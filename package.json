@@ -1,0 +1,16 @@
+{
+  "name": "ts-intro",
+  "version": "1.0.0",
+  "description": "*Arrays*\r -> DS used to store multiple values in a single variable",
+  "main": "ndex.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
