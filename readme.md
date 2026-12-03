@@ -58,7 +58,7 @@ comes with an engine that allows us to run JS outside the browser
 5. Create a TS file with a .ts extension and write TS source code
 6. Compile TS code : *npx tsc* --> looks for TS files in the project and generates corresponding JS files 
   e.g index.ts ----> index.js
-7.Execute the generated JS file e.g *node index.js* 
+7. Execute the generated JS file e.g *node index.js* 
 
 
 
@@ -132,13 +132,12 @@ Tuple : allows us to hold multiple values of different types but at fixed positi
   - Below 40: "F"
 
 
+*Objects*
+-->
+
+*type aliases & interfaces*
+--> they allow us to define reusable
 
 
-
-*Arrays*
--> DS used to store multiple values in a single variable
-
-let numbers =[1,2,3,4,5]
-
-let arrayName : number[] = [values]
-let arrayName : string[] = [values]
+*optional and readonly properties*
+*intersection types*

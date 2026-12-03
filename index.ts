@@ -17,11 +17,16 @@ numbers.push(70)
 
 console.log(numbers)
 
+
+//type inference
 let bools = [true, false, false]
 
 
+//union
 let arr : (string | number | boolean)[] = [
     "Steve", 23, true, "Max", "Anne", false, 34.89
 ]
 
+
+//tuple
 let arr2 : [ string, boolean, number] = ["Jane", false, 500]
